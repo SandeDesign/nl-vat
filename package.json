@@ -1,0 +1,21 @@
+{
+  "name": "nl-vat",
+  "version": "1.0.0",
+  "description": "Dutch VAT totals for invoices: per-rate rounding in cents, reverse charge and exemptions.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "keywords": ["btw", "vat", "invoice", "netherlands", "rounding"],
+  "author": "SandeDesign",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
